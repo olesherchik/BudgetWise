@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "933929079713",
+    "project_id": "budgetwise-297e0",
+    "storage_bucket": "budgetwise-297e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:933929079713:android:e415fe343e5092c3d9b1e0",
+        "android_client_info": {
+          "package_name": "com.example.budgetwise_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqpfA4E3B0wlim3HKxqsRzPAP2-KUkjuQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
